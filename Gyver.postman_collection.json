@@ -1,0 +1,50 @@
+{
+	"info": {
+		"_postman_id": "56c91068-19a1-47d4-9ec4-e538ed20c2a0",
+		"name": "Gyver",
+		"description": "Collection per testare l'endpoint /process del microservizio NestJS PDF + JSON → OpenAI",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "4721943"
+	},
+	"item": [
+		{
+			"name": "POST /process",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "metadata",
+							"value": "{\n  \"first_name\": \"Mattia\",\n  \"last_name\": \"Zarrelli\",\n  \"telefono\": \"+393334445555\",\n  \"città\": \"Pieve di cento \",\n  \"provincia\": \"BO - Bologna\",\n  \"data_nascita\": \"29/03/1969\",\n  \"anni_esperienza\": \"più di 20 anni\",\n  \"competenze\": \"Quadri BT; Quadri MT; Cabine MT/BT; Sottostazioni elettriche; Rete elettrica; Impianti TVCC; Impianti elettrostrumentali; Fotovoltaico industriale\"\n}",
+							"type": "text"
+						},
+						{
+							"key": "conversation",
+							"value": "{\n  \"messages\": [\n    {\n      \"sender\": \"gyver\",\n      \"text\": \"Ciao Mattia! Ti scrivo per avere qualche dettaglio in più sulla tua esperienza. Va bene?\"\n    },\n    {\n      \"sender\": \"candidate\",\n      \"text\": \"Sì sì certo, dimmi pure\"\n    },\n    {\n      \"sender\": \"gyver\",\n      \"text\": \"Vedo che hai più di 20 anni di esperienza. Su che tipo di impianti hai lavorato più spesso?\"\n    },\n    {\n      \"sender\": \"candidate\",\n      \"text\": \"Eh guarda… di tutto un po’, soprattutto quadri BT e MT, a volte cabine MT/BT quando ero in cantiere\"\n    },\n    {\n      \"sender\": \"candidate\",\n      \"text\": \"Poi ho fatto anche rete elettrica ma non tutta, alcune parti tipo interventi veloci\"\n    },\n    {\n      \"sender\": \"gyver\",\n      \"text\": \"Ok. Hai esperienza sulla manutenzione di impianti industriali?\"\n    },\n    {\n      \"sender\": \"candidate\",\n      \"text\": \"Boh sì manutenzione però dipende, negli ultimi anni ero più su impianti civili\"\n    },\n    {\n      \"sender\": \"candidate\",\n      \"text\": \"Diciamo capannoni, roba così\"\n    },\n    {\n      \"sender\": \"gyver\",\n      \"text\": \"Come te la cavi con schemi elettrici e meccanici?\"\n    },\n    {\n      \"sender\": \"candidate\",\n      \"text\": \"Gli elettrici sì, meccanici boh, dipende… quelli semplici dai\"\n    },\n    {\n      \"sender\": \"candidate\",\n      \"text\": \"Ultimamente li guardo meno, però mi arrangio\"\n    },\n    {\n      \"sender\": \"gyver\",\n      \"text\": \"Se ti capitasse di dover fare anche un po' di rilievi o misure in cantiere, sarebbe un problema?\"\n    },\n    {\n      \"sender\": \"candidate\",\n      \"text\": \"Mah no, li ho fatti qualche volta, ma non sono un progettista eh\"\n    },\n    {\n      \"sender\": \"candidate\",\n      \"text\": \"Però mi è capitato di segnare robe per quelli dell'ufficio tecnico\"\n    },\n\n    {\n      \"sender\": \"gyver\",\n      \"text\": \"Interessante. Ti è mai capitato di usare software tipo CAD o simili?\"\n    },\n    {\n      \"sender\": \"candidate\",\n      \"text\": \"CAD visto usare. Io ogni tanto apro i disegni e ci scrivo sopra, ma proprio base\"\n    },\n    {\n      \"sender\": \"candidate\",\n      \"text\": \"Però mi piacerebbe imparare, mi incuriosisce la parte di progettazione\"\n    },\n    {\n      \"sender\": \"gyver\",\n      \"text\": \"Perfetto. Passando ad altro: saresti disponibile a spostarti per un lavoro stabile?\"\n    },\n    {\n      \"sender\": \"candidate\",\n      \"text\": \"Non so. Dipende, forse sì, con un aiuto per la casa\"\n    },\n    {\n      \"sender\": \"candidate\",\n      \"text\": \"Ho famiglia qui, quindi non è semplice\"\n    },\n\n    {\n      \"sender\": \"gyver\",\n      \"text\": \"Hai mai fatto installazioni su tetti o coperture?\"\n    },\n    {\n      \"sender\": \"candidate\",\n      \"text\": \"Qualcosa sì su capannoni per tirare linee in quota, ma niente pannelli veri e propri\"\n    },\n    {\n      \"sender\": \"candidate\",\n      \"text\": \"Però non ho problemi con l’altezza, basta che ci siano le sicurezze\"\n    },\n    {\n      \"sender\": \"gyver\",\n      \"text\": \"Hai mai collegato inverter, sistemi di monitoraggio o impianti fotovoltaici?\"\n    },\n    {\n      \"sender\": \"candidate\",\n      \"text\": \"Inverter no, però ho collegato quadri di bassa, non so se è simile\"\n    },\n    {\n      \"sender\": \"candidate\",\n      \"text\": \"Mi hanno fatto vedere una volta un impianto fotovoltaico, ma roba veloce\"\n    },\n    {\n      \"sender\": \"gyver\",\n      \"text\": \"Ok, come ti senti con automazione industriale? PLC, sensori, diagnostica?\"\n    },\n    {\n      \"sender\": \"candidate\",\n      \"text\": \"PLC poco, visto solo roba semplice\"\n    },\n    {\n      \"sender\": \"candidate\",\n      \"text\": \"Diagnostica invece sì\"\n    },\n    {\n      \"sender\": \"candidate\",\n      \"text\": \"Io se serve formazione la faccio eh\"\n    },\n\n    {\n      \"sender\": \"gyver\",\n      \"text\": \"A livello di preferenze, preferisci un lavoro più operativo o più tecnico da ufficio?\"\n    },\n    {\n      \"sender\": \"candidate\",\n      \"text\": \"Operativo mi piace, però non mi dispiacerebbe crescere verso qualcosa di più tecnico\"\n    },\n    {\n      \"sender\": \"candidate\",\n      \"text\": \"Non voglio tornare solo a fare i soliti impianti per sempre\"\n    },\n\n    {\n      \"sender\": \"gyver\",\n      \"text\": \"Ultima cosa: che orari di lavoro preferisci?\"\n    },\n    {\n      \"sender\": \"candidate\",\n      \"text\": \"8-17 ok, sabati ogni tanto, notti no\"\n    },\n    {\n      \"sender\": \"candidate\",\n      \"text\": \"Fammi sapere se serve altro\"\n    }\n  ]\n}",
+							"type": "text"
+						},
+						{
+							"key": "file",
+							"type": "file",
+							"src": "postman-cloud:///1f0ca147-e64f-4e70-8199-abd040aded3e"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://localhost:3000/process",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"process"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
